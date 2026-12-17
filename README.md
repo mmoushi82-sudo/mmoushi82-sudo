@@ -1,6 +1,39 @@
-Hi, I’m Moushigan, a Python Developer Fresher from India. I have a B.Sc. in Computer Science (AI & DS) and I enjoy building simple Python projects. I’m looking for entry-level Python development opportunities where I can learn and grow. Skills: Python, FastAPI, basic SQL. Projects: add any small project you tried, email-mmoushi82@gmail.com
-##PROJECTS
-TITLE
-Simple Python calculator
-"A small command line calculator using python functions"
+ Hi, I'm Moushigan R 👋
 
+### 🐍 Python Developer | Fresher
+
+B.Sc Computer Science (AI & Data Science) Graduate | 2026
+
+I'm an aspiring Python Developer passionate about programming, backend development, and building useful applications.
+
+### 💻 Technical Skills
+
+- Python
+- FastAPI
+- MySQL
+- Java
+- Git & GitHub
+- Microsoft Excel
+
+### 🚀 Projects
+
+*1. Simple Python Calculator*
+- A command-line calculator using Python functions.
+- Practice project to improve Python programming skills.
+
+*2. FastAPI Projects*
+- Exploring backend development using Python and FastAPI.
+
+### 🎯 Currently Learning
+
+- Python Programming
+- Backend Development
+- REST API Development
+- Database Management
+
+### 🌐 Connect With Me
+
+- Email: mmoushi82@gmail.com
+
+---
+⭐ Thank you for visiting my GitHub profile!
