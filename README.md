@@ -1,5 +1,3 @@
-BEST
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:090817,25:17102F,55:493078,100:FFD700&text=MOUSHIGAN%20R&fontSize=68&fontColor=FFF4C2&stroke=FFD700&strokeWidth=1&animation=fadeIn&desc=ASPIRING%20PYTHON%20AI%20DEVELOPER&descSize=18&descAlignY=72"/>
